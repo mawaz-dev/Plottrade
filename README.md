@@ -258,3 +258,5 @@ python -m pip install playwright==1.62.0
 python -m playwright install chromium
 python extensions/listing-comparison/browser_smoke.py
 ```
+
+![Actual property-comparison interface with fictional listing unit-price calculations](extensions/listing-comparison/screenshot.png)
